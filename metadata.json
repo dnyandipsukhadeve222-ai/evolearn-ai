@@ -1,0 +1,6 @@
+{
+  "name": "EVOLearn AI",
+  "description": "Autonomous self-learning AI Data Analyst Agent — Analyze. Reflect. Learn. Improve. Powered by persistent experience memory, deterministic analytics, and real-time evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
