@@ -16,7 +16,7 @@ EVOLearn AI is an autonomous, memory-based self-learning AI Data Analyst platfor
 - **Real-Time Live Agent Streaming**: Server-Sent Events (SSE) push actual backend events across the 9-stage pipeline (`User Task` -> `Dataset Validation` -> `Experience Retrieval` -> `Data Analysis` -> `Result Evaluation` -> `Reflection` -> `Learning` -> `Experience Memory` -> `Final Result`).
 - **Persistent Database**: Automatically runs local SQLite (`data/evolearn.db`) with all 9 normalized tables. Also includes `/migrations/002_supabase_postgres_pgvector.sql` for optional Supabase PostgreSQL + `pgvector` deployment.
 
-## Repeatable Hackathon Demo (PS07)
+## Repeatable Hackathon Demo 
 
 1. Navigate to **New Analysis** and click **Load Demo** on **Sales Q1 (Contains Duplicate IDs)** (`Demo Data · Step 1`).
 2. Run in **Self-Learning** (or **Baseline Control**) mode and observe the **Live Agent** stream.
