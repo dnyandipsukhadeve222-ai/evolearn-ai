@@ -1,3 +1,4 @@
+<img width="1865" height="850" alt="Screenshot 2026-12-28 225750" src="https://github.com/user-attachments/assets/8535e5c6-18d7-4463-853f-113a8ab41067" />
 # EVOLearn AI
 
 **Analyze. Reflect. Learn. Improve.**
